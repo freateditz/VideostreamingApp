@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "495233349035",
+    "project_id": "videostreamingapp-376e3",
+    "storage_bucket": "videostreamingapp-376e3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:495233349035:android:bf02025bb8af0f27b68eee",
+        "android_client_info": {
+          "package_name": "com.example.videostreamingapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDb95Bm0IsA4XLD3KCbad1kccla-MaY6u4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
